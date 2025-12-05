@@ -1,0 +1,7 @@
+{
+  "name": "Sehat Sahulat",
+  "description": "گھر بیٹھے علاج اور طبی مشورے کے لیے ایک ایپ (App for home treatment and medical advice)",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
